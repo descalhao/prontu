@@ -1,0 +1,14 @@
+Prontu - prontuário por voz para pronto-socorro
+Copyright (c) 2026 o autor (titular dos direitos do repositório github.com/descalhao). Todos os direitos reservados.
+
+Este software, incluindo código-fonte, código compilado, prompts, esquemas, textos, marca e
+documentação, é protegido pela Lei 9.609/98 (Lei do Software) e pela Lei 9.610/98 (Direitos Autorais).
+
+NÃO é software livre nem de código aberto. Sem licença escrita e assinada pelo titular, é proibido:
+- copiar, reproduzir, modificar, adaptar, traduzir ou criar obras derivadas;
+- fazer engenharia reversa, descompilar ou tentar extrair o código, os prompts ou a lógica do servidor;
+- distribuir, sublicenciar, vender, alugar, hospedar para terceiros ou disponibilizar a terceiros;
+- usar a marca "Prontu" ou apresentar o software como de outra autoria.
+
+O acesso ao sistema por profissionais autorizados de uma instituição de saúde, nos termos de contrato
+com o titular, não transfere nenhum direito sobre o software.
